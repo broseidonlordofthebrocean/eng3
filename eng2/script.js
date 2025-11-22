@@ -15,7 +15,7 @@
     };
 
     // Mock API configuration
-    const API_BASE = '/api'; // Replace with actual API endpoint
+    const API_BASE = "https://engineering-api.onrender.com";
     const USE_MOCK_DATA = true; // Set to false when real API is ready
 
     // ========================================
